@@ -1,4 +1,4 @@
-# Self-Improving Agentic RAG System
+# Self-Improving Agentic-RAG System
 
 A production-oriented, self-improving Retrieval-Augmented Generation (RAG) system built in Python using:
 
