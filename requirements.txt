@@ -1,0 +1,11 @@
+langchain
+
+langgraph
+
+faiss-cpu
+
+sentence-transformers
+
+langchain-ollama
+
+langchain-huggingface

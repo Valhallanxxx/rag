@@ -1,0 +1,50 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Virtual Environment
+# =========================
+.venv/
+venv/
+
+# =========================
+# Environment Variables (DO NOT COMMIT)
+# =========================
+.env
+
+# =========================
+# Vector Database & Runtime Artifacts (DO NOT COMMIT)
+# =========================
+faiss_index/
+feedback_memory.json
+
+# =========================
+# LangChain / LangGraph runtime
+# =========================
+.langgraph/
+.langchain/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
